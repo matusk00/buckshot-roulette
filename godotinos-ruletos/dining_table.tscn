@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://eus3srqpjk64"]
+
+[ext_resource type="PackedScene" uid="uid://buohr7j6l1e2a" path="res://dining_table.fbx" id="1_n3ks8"]
+[ext_resource type="Texture2D" uid="uid://cn4ivyhbbaqex" path="res://dining_table_Wood052_1K-JPG_Color.jpg" id="2_ra2tf"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_fc0e3"]
+albedo_texture = ExtResource("2_ra2tf")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_7jktm"]
+albedo_texture = ExtResource("2_ra2tf")
+
+[node name="dining_table" unique_id=1113799590 instance=ExtResource("1_n3ks8")]
+
+[node name="Cube_026" parent="." index="0" unique_id=1650776077]
+surface_material_override/0 = SubResource("StandardMaterial3D_fc0e3")
+
+[node name="Cylinder_014" parent="." index="1" unique_id=547122171]
+surface_material_override/0 = SubResource("StandardMaterial3D_7jktm")

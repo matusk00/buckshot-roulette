@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://mgri4d8df2dn"]
+
+[ext_resource type="PackedScene" uid="uid://c7or5xk4m6234" path="res://FBX/Shotgun_1.fbx" id="1_7hi50"]
+[ext_resource type="Texture2D" uid="uid://dppbqkh3atwxa" path="res://textures/rusty_metal_04_Diffuse.jpg" id="2_gx8pj"]
+[ext_resource type="Texture2D" uid="uid://dxxucctnkxh4o" path="res://textures/rusty_metal_04_AO.jpg" id="3_ppe3v"]
+[ext_resource type="Texture2D" uid="uid://bui8numpigqts" path="res://textures/old_planks_02_Diffuse.jpg" id="4_cxg4t"]
+[ext_resource type="Texture2D" uid="uid://cx1we28julmnh" path="res://textures/brown_leather_Diffuse.jpg" id="5_mpxs0"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_m7myp"]
+albedo_texture = ExtResource("2_gx8pj")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_gu8lq"]
+albedo_texture = ExtResource("3_ppe3v")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_pqpip"]
+albedo_texture = ExtResource("4_cxg4t")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_xh3tf"]
+albedo_texture = ExtResource("5_mpxs0")
+
+[node name="Shotgun_1" unique_id=1630658560 instance=ExtResource("1_7hi50")]
+
+[node name="Shotgun_1" parent="." index="0" unique_id=1129519879]
+surface_material_override/0 = SubResource("StandardMaterial3D_m7myp")
+surface_material_override/1 = SubResource("StandardMaterial3D_gu8lq")
+surface_material_override/2 = SubResource("StandardMaterial3D_pqpip")
+surface_material_override/3 = SubResource("StandardMaterial3D_xh3tf")

@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://oepoft0fc62q"]
+
+[ext_resource type="PackedScene" uid="uid://bmon7h1t4rrwh" path="res://Wall_1.fbx" id="1_y4f30"]
+[ext_resource type="Texture2D" uid="uid://bjj83wxhf58f6" path="res://WoodGround.jpg" id="2_y4f30"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_xduj2"]
+albedo_texture = ExtResource("2_y4f30")
+
+[node name="Wall_1" unique_id=1020689222 instance=ExtResource("1_y4f30")]
+
+[node name="Wall_1" parent="." index="0" unique_id=1521202698]
+surface_material_override/0 = SubResource("StandardMaterial3D_xduj2")
