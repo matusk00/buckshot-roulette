@@ -1,26 +1,32 @@
 [gd_scene format=3 uid="uid://mgri4d8df2dn"]
 
-[ext_resource type="PackedScene" uid="uid://c7or5xk4m6234" path="res://FBX/Shotgun_1.fbx" id="1_7hi50"]
-[ext_resource type="Texture2D" uid="uid://dppbqkh3atwxa" path="res://textures/rusty_metal_04_Diffuse.jpg" id="2_gx8pj"]
-[ext_resource type="Texture2D" uid="uid://dxxucctnkxh4o" path="res://textures/rusty_metal_04_AO.jpg" id="3_ppe3v"]
-[ext_resource type="Texture2D" uid="uid://bui8numpigqts" path="res://textures/old_planks_02_Diffuse.jpg" id="4_cxg4t"]
-[ext_resource type="Texture2D" uid="uid://cx1we28julmnh" path="res://textures/brown_leather_Diffuse.jpg" id="5_mpxs0"]
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_jx0ol"]
+load_path = "res://.godot/imported/rusty_metal_04_Diffuse.jpg-b9aff9de7f5ac7fac96aefc53086d53e.s3tc.ctex"
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_m7myp"]
-albedo_texture = ExtResource("2_gx8pj")
+albedo_texture = SubResource("CompressedTexture2D_jx0ol")
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_v100i"]
+load_path = "res://.godot/imported/rusty_metal_04_AO.jpg-2d0fae4d4e7205ac95eb22f4d88e8db5.s3tc.ctex"
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_gu8lq"]
-albedo_texture = ExtResource("3_ppe3v")
+albedo_texture = SubResource("CompressedTexture2D_v100i")
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_w6kv6"]
+load_path = "res://.godot/imported/old_planks_02_Diffuse.jpg-5494f1bea7df759c98b2ac6990fbe49b.s3tc.ctex"
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_pqpip"]
-albedo_texture = ExtResource("4_cxg4t")
+albedo_texture = SubResource("CompressedTexture2D_w6kv6")
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_b578n"]
+load_path = "res://.godot/imported/brown_leather_Diffuse.jpg-d0b716811a10521a99e55679abc7a599.s3tc.ctex"
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_xh3tf"]
-albedo_texture = ExtResource("5_mpxs0")
+albedo_texture = SubResource("CompressedTexture2D_b578n")
 
-[node name="Shotgun_1" unique_id=1630658560 instance=ExtResource("1_7hi50")]
+[node name="Shotgun_1" unique_id=1630658560]
 
-[node name="Shotgun_1" parent="." index="0" unique_id=1129519879]
+[node name="Shotgun_1" parent="." index="0" unique_id=242700591]
 surface_material_override/0 = SubResource("StandardMaterial3D_m7myp")
 surface_material_override/1 = SubResource("StandardMaterial3D_gu8lq")
 surface_material_override/2 = SubResource("StandardMaterial3D_pqpip")

@@ -5,7 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://b7howl3iiyouo" path="res://floor.tscn" id="4_7jktm"]
 [ext_resource type="PackedScene" uid="uid://eus3srqpjk64" path="res://dining_table.tscn" id="4_fc0e3"]
 [ext_resource type="PackedScene" uid="uid://oepoft0fc62q" path="res://wall.tscn" id="5_7jktm"]
-[ext_resource type="PackedScene" uid="uid://c7or5xk4m6234" path="res://FBX/Shotgun_1.fbx" id="6_eow3j"]
+[ext_resource type="PackedScene" uid="uid://c7or5xk4m6234" path="res://basic assets that can be used for any type of game so you can just import it to any godot project at the start of creation of the project/FBX/Shotgun_1.fbx" id="6_eow3j"]
 [ext_resource type="PackedScene" uid="uid://mgri4d8df2dn" path="res://shotgun_1.tscn" id="7_j5wjh"]
 
 [sub_resource type="Environment" id="Environment_feb5d"]
